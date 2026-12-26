@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Catálogo de diseños de escritorio para WARRIOR.">
+  <title>WARRIOR — Galería oficial</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">W</span> WARRIOR</a>
+    <nav aria-label="Navegación"><a href="#designs">Diseños</a><a href="#install">Cómo instalar</a></nav>
+    <div id="socials" class="socials"></div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">PERSONALIZA TU ESCRITORIO</p>
+        <h1>Tu espacio.<br><span>Tu estilo.</span></h1>
+        <p>Explora diseños completos para WARRIOR y transforma tu escritorio con un archivo.</p>
+        <a class="primary" href="#designs">Explorar diseños <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-display" aria-hidden="true">
+        <div class="display-top"><i></i><i></i><i></i><span>WARRIOR</span></div>
+        <div class="art"><div class="art-clock">08<span>:42</span></div><div class="art-hill hill-one"></div><div class="art-hill hill-two"></div><div class="art-dock"><b></b><b></b><b></b><b></b><b></b></div></div>
+        <div class="display-bottom"></div>
+      </div>
+    </section>
+    <section class="catalog" id="designs">
+      <div class="section-heading"><div><h2>Diseños de escritorio</h2><p>Descarga un archivo .WARRIOR e impórtalo en la aplicación.</p></div><span id="count" aria-live="polite"></span></div>
+      <div class="filters"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Buscar un diseño..." aria-label="Buscar diseño"></label><select id="category" aria-label="Filtrar categoría"><option value="">Todas las categorías</option></select></div>
+      <div id="status" class="empty" role="status"><h3>Cargando diseños…</h3></div>
+      <div id="grid" class="grid"></div>
+    </section>
+    <section class="instructions" id="install">
+      <h2>Un archivo. Un nuevo escritorio.</h2>
+      <div class="steps">
+        <article><h3>1. Descarga</h3><p>Selecciona un diseño y guarda el archivo .WARRIOR.</p></article>
+        <article><h3>2. Importa</h3><p>Abre los ajustes de WARRIOR y elige Importar diseño.</p></article>
+        <article><h3>3. Personaliza</h3><p>Organiza tus aplicaciones, modifica tus widgets y guarda los cambios de tu diseño.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand small" href="./"><span class="mark" aria-hidden="true">W</span> WARRIOR</a><span>Galería de diseños · Archivos de personalización</span></footer>
+</body>
+</html>

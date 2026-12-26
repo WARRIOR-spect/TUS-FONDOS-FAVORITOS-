@@ -1,0 +1,137 @@
+{
+    "socials":  {
+                    "instagram":  "",
+                    "tiktok":  "",
+                    "github":  ""
+                },
+    "designs":  [
+                    {
+                        "id":  "rukkia",
+                        "name":  "RUKKIA",
+                        "category":  "Anime",
+                        "description":  "",
+                        "preview":  "previews/rukkia.png",
+                        "download":  "designs/rukkia.warrior"
+                    },
+                    {
+                        "id":  "2b",
+                        "name":  "2B",
+                        "category":  "Anime",
+                        "description":  "",
+                        "preview":  "previews/2b.png",
+                        "download":  "designs/2b.warrior"
+                    },
+                    {
+                        "id":  "corona",
+                        "name":  "corona",
+                        "category":  "Anime",
+                        "description":  "",
+                        "preview":  "previews/corona.png",
+                        "download":  "designs/corona.warrior"
+                    },
+                    {
+                        "id":  "estetico",
+                        "name":  "estetico",
+                        "category":  "Anime",
+                        "description":  "",
+                        "preview":  "previews/estetico.png",
+                        "download":  "designs/estetico.warrior"
+                    },
+                    {
+                        "id":  "fondo-rojo",
+                        "name":  "fondo rojo",
+                        "category":  "Anime",
+                        "description":  "",
+                        "preview":  "previews/fondo-rojo.png",
+                        "download":  "designs/fondo-rojo.warrior"
+                    },
+                    {
+                        "id":  "hunterxhunter",
+                        "name":  "hunterXhunter",
+                        "category":  "Anime",
+                        "description":  "",
+                        "preview":  "previews/hunterxhunter.png",
+                        "download":  "designs/hunterxhunter.warrior"
+                    },
+                    {
+                        "id":  "reze",
+                        "name":  "reze",
+                        "category":  "Anime",
+                        "description":  "",
+                        "preview":  "previews/reze.png",
+                        "download":  "designs/reze.warrior"
+                    },
+                    {
+                        "id":  "urabe",
+                        "name":  "urabe",
+                        "category":  "Anime",
+                        "description":  "",
+                        "preview":  "previews/urabe.png",
+                        "download":  "designs/urabe.warrior"
+                    },
+                    {
+                        "id":  "miku",
+                        "name":  "Miku",
+                        "category":  "Anime",
+                        "description":  "",
+                        "preview":  "previews/miku.png",
+                        "download":  "designs/miku.warrior"
+                    },
+                    {
+                        "id":  "rem",
+                        "name":  "Rem",
+                        "category":  "Anime",
+                        "description":  "",
+                        "preview":  "previews/rem.png",
+                        "download":  "designs/rem.warrior"
+                    },
+                    {
+                        "id":  "neon-rosa",
+                        "name":  "Neón rosa",
+                        "category":  "Anime",
+                        "description":  "",
+                        "preview":  "previews/neon-rosa.png",
+                        "download":  "designs/neon-rosa.warrior"
+                    },
+                    {
+                        "id":  "ellen",
+                        "name":  "Ellen",
+                        "category":  "Anime",
+                        "description":  "",
+                        "preview":  "previews/ellen.png",
+                        "download":  "designs/ellen.warrior"
+                    },
+                    {
+                        "id":  "cristiano",
+                        "name":  "Cristiano",
+                        "category":  "Deportes",
+                        "description":  "",
+                        "preview":  "previews/cristiano.png",
+                        "download":  "designs/cristiano.warrior"
+                    },
+                    {
+                        "id":  "hollow-knight",
+                        "name":  "Hollow Knight",
+                        "category":  "Videojuegos",
+                        "description":  "",
+                        "preview":  "previews/hollow-knight.png",
+                        "download":  "designs/hollow-knight.warrior"
+                    },
+                    {
+                        "id":  "noche-azul",
+                        "name":  "Noche azul",
+                        "category":  "Anime",
+                        "description":  "",
+                        "preview":  "previews/noche-azul.png",
+                        "download":  "designs/noche-azul.warrior"
+                    },
+                    {
+                        "id":  "frieren",
+                        "name":  "Frieren",
+                        "category":  "Anime",
+                        "description":  "",
+                        "preview":  "previews/frieren.png",
+                        "download":  "designs/frieren.warrior"
+                    }
+                ]
+}
