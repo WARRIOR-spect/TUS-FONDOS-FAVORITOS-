@@ -148,6 +148,14 @@
                         "description":  "",
                         "preview":  "previews/endou-impulso.png",
                         "download":  "designs/endou-impulso.warrior"
+                    },
+                    {
+                        "id":  "estadio-duelo",
+                        "name":  "Estadio Duelo",
+                        "category":  "Anime",
+                        "description":  "",
+                        "preview":  "previews/estadio-duelo.png",
+                        "download":  "designs/estadio-duelo.warrior"
                     }
                 ]
 }
