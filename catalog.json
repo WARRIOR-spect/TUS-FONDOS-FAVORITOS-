@@ -180,6 +180,30 @@
                         "description":  "",
                         "preview":  "previews/messi-capitan.png",
                         "download":  "designs/messi-capitan.warrior"
+                    },
+                    {
+                        "id":  "blue-lock-arena",
+                        "name":  "Blue Lock Arena",
+                        "category":  "Anime",
+                        "description":  "",
+                        "preview":  "previews/blue-lock-arena.png",
+                        "download":  "designs/blue-lock-arena.warrior"
+                    },
+                    {
+                        "id":  "super-campeones-victoria",
+                        "name":  "Super Campeones Victoria",
+                        "category":  "Anime",
+                        "description":  "",
+                        "preview":  "previews/super-campeones-victoria.png",
+                        "download":  "designs/super-campeones-victoria.warrior"
+                    },
+                    {
+                        "id":  "oliver-tiro-final",
+                        "name":  "Oliver Tiro Final",
+                        "category":  "Anime",
+                        "description":  "",
+                        "preview":  "previews/oliver-tiro-final.png",
+                        "download":  "designs/oliver-tiro-final.warrior"
                     }
                 ]
 }
