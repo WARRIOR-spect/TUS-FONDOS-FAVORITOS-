@@ -172,6 +172,14 @@
                         "description":  "",
                         "preview":  "previews/cr7-tormenta.png",
                         "download":  "designs/cr7-tormenta.warrior"
+                    },
+                    {
+                        "id":  "messi-capitan",
+                        "name":  "Messi Capitan",
+                        "category":  "Fútbol",
+                        "description":  "",
+                        "preview":  "previews/messi-capitan.png",
+                        "download":  "designs/messi-capitan.warrior"
                     }
                 ]
 }
