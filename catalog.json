@@ -140,6 +140,14 @@
                         "description":  "",
                         "preview":  "previews/raimon-equipo.png",
                         "download":  "designs/raimon-equipo.warrior"
+                    },
+                    {
+                        "id":  "endou-impulso",
+                        "name":  "Endou Impulso",
+                        "category":  "Anime",
+                        "description":  "",
+                        "preview":  "previews/endou-impulso.png",
+                        "download":  "designs/endou-impulso.warrior"
                     }
                 ]
 }
