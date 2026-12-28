@@ -132,6 +132,14 @@
                         "description":  "",
                         "preview":  "previews/frieren.png",
                         "download":  "designs/frieren.warrior"
+                    },
+                    {
+                        "id":  "raimon-equipo",
+                        "name":  "Raimon Equipo",
+                        "category":  "Anime",
+                        "description":  "",
+                        "preview":  "previews/raimon-equipo.png",
+                        "download":  "designs/raimon-equipo.warrior"
                     }
                 ]
 }
