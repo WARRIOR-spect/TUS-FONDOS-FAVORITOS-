@@ -156,6 +156,22 @@
                         "description":  "",
                         "preview":  "previews/estadio-duelo.png",
                         "download":  "designs/estadio-duelo.warrior"
+                    },
+                    {
+                        "id":  "messi-estadio",
+                        "name":  "Messi Estadio",
+                        "category":  "Fútbol",
+                        "description":  "",
+                        "preview":  "previews/messi-estadio.png",
+                        "download":  "designs/messi-estadio.warrior"
+                    },
+                    {
+                        "id":  "cr7-tormenta",
+                        "name":  "CR7 Tormenta",
+                        "category":  "Fútbol",
+                        "description":  "",
+                        "preview":  "previews/cr7-tormenta.png",
+                        "download":  "designs/cr7-tormenta.warrior"
                     }
                 ]
 }
